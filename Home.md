@@ -1,4 +1,7 @@
 Welcome to the GameNation wiki!
 
 
-> Wouter is een noob!
+# Running spring locally
+## Prerequisites
+* Most recent JDK version: https://goo.gl/hHQFVC
+* A lot of patience
