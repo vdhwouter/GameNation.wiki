@@ -10,5 +10,6 @@ Welcome to the GameNation wiki!
 * A lot of patience
 
 ## Starting required processes
-* Start mongo server by executing `mongod` in cmd (Or add it to windows services using `mongod --install`)
+* Start mongo server by executing `mongod` in cmd 
+(Or add it to windows services using `mongod --install`)
 * Execute `gradlew bootRun` in cmd
