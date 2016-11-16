@@ -2,7 +2,7 @@
 
 ### Get all users
 
-`_url_/users`
+`url/users`
 
 * Description: Use following url to get a listing of all the users of the database.
 * Parameters: N/A
@@ -12,8 +12,10 @@
 
 ### Get a specific user
 
-`_url_/users/{username}`
+`url/users/{username}`
 
 * Description: Use following url to get a single user
 * Parameters: Username of the requested user
 * Response: JSON object with data of the requested user
+
+***
