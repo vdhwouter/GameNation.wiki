@@ -1,1 +1,3 @@
-test
+# Getting data
+
+## Get a specific user
