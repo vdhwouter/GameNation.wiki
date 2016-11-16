@@ -1,3 +1,3 @@
-# Getting data
+## Getting data
 
-## Get a specific user
+### Get a specific user
