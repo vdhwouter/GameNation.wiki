@@ -10,6 +10,7 @@
 
 ***
 
+
 ### Get a specific user
 
 [GET] `url/api/users/{userid}`
@@ -17,6 +18,45 @@
 * Description: Use following url to get a single user
 * Parameters: Userid of the requested user
 * Response: JSON object with data of the requested user
+
+***
+
+
+### Get all games
+
+[GET] `url/api/games`
+
+* Description: Use following url to get all games in db (independend from user)
+* Parameters: N/A
+* Response: JSON object with all games available
+
+***
+
+
+### Get a specific game
+
+[GET] `url/api/games/{game}`
+
+* Description: Use following url to get a specific game
+* Parameters: @game
+* Response: JSON object with a specific game
+
+***
+
+
+### Get all games by user
+
+[GET] `url/api/{user}/games`
+
+* Description: Use following url to get all games owned by a user
+* Parameters: Userid of the requested user
+* Response: JSON object with all the game objects
+
+
+
+
+
+
 
 ## Saving data
 
@@ -27,6 +67,8 @@
 * Parameters: @username, @email, @password
 * Response: JSON object of the new user (only during testing)
 
+***
+
 
 ### Update info of user
 
@@ -35,6 +77,25 @@
 * Parameters: @username, @email, @password, @firstname, @lastname, @discord, @teamspeak, @description, @email
 * Response: JSON object of the new user (only during testing)
 
+***
+
+
+### Add game to db
+
+[POST] `url/api/games` 
+* Description: Use following url to add a game to a user
+* Parameters: @name, @description, @imageName
+* Response: JSON object of the new user (only during testing)
+
+***
+
+
+### Add game to user
+
+[POST] `url/api/{user}/games` 
+* Description: Use following url to add a game to a user
+* Parameters: @user, @games, @skill
+* Response: JSON object of the new user (only during testing)
 
 
 
