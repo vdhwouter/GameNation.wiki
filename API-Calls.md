@@ -99,4 +99,22 @@
 
 
 
+## Friends
 
+### Get friends for user >> NOT YET IMPLEMENTED
+
+[GET] `url/api/users/{userID}/friends`
+
+* Description: get a list of users who are friends with the given user.
+* Parameters: N/A
+* Response: JSON object with all friends as users
+
+***
+
+### Get friendrequests for user
+
+[GET] `url/api/users/{userID}/friendrequests?direction={from,to,both}`
+
+* Description: get a list of the friendrequests from/to the user.
+* Parameters: Optional: direction: "to", "from", "both". Default is "both"
+* Response: JSON list of the friendrequests from/to the user.
