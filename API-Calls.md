@@ -111,7 +111,7 @@
 
 ***
 
-### Get friendrequests for user
+### Get friendrequests for user >> NOT YET IMPLEMENTED
 
 [GET] `url/api/users/{userID}/friendrequests?direction={from,to,both}`
 
