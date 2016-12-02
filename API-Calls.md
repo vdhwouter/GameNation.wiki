@@ -55,9 +55,6 @@
 
 
 
-
-
-
 ## Saving data
 
 ### Save a user at registration
@@ -121,6 +118,8 @@
  - Optional: direction: "to", "from", "both". Default is "both"
 * Response: JSON list of the friendrequests from/to the user.
 
+***
+
 ### Add as friend / Accept friend
 
 [POST] `url/api/users/{userID}/friends`
@@ -128,6 +127,8 @@
 * Description: send friendrequest or accept if one already exists.
 * Body: { "user": "id of user you want to add" }
 * Response: JSON object (Friend): status of the current relation of the friendship.
+
+***
 
 ### Decline friendrequest / End friendship
 
