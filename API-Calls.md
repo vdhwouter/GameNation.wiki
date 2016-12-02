@@ -101,7 +101,7 @@
 
 ## Friends
 
-### Get friends for user >> NOT YET IMPLEMENTED
+### Get friends for user
 
 [GET] `url/api/users/{userID}/friends`
 
