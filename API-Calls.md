@@ -116,5 +116,29 @@
 [GET] `url/api/users/{userID}/friendrequests?direction={from,to,both}`
 
 * Description: get a list of the friendrequests from/to the user.
-* Parameters: Optional: direction: "to", "from", "both". Default is "both"
+* Parameters: 
+ - userId: userid of user whose friendrequests are requested
+ - Optional: direction: "to", "from", "both". Default is "both"
 * Response: JSON list of the friendrequests from/to the user.
+
+### Add as friend / Accept friend
+
+[POST] `url/api/users/{userID}/friends`
+
+* Description: send friendrequest or accept if one already exists.
+* Body: { "user": "id of user you want to add" }
+* Response: JSON object (Friend): status of the current relation of the friendship.
+
+### Decline friendrequest / End friendship
+
+[DELETE] `url/api/users/{userID}/friends/{friendID}`
+
+* Description: Decline friendrequest or delete friend if you are friends already.
+* Parameters: 
+  - UserID: user who wants to send the request
+  - FriendId: friend who you want to decline/delete
+* Response: N/A
+
+
+
+
